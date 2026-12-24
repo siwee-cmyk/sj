@@ -17,12 +17,16 @@ a{color:var(--ac)}
 .topbar{text-align:right;margin:0 2px 6px}
 .adm{font-size:12px;color:var(--mut);border:1px solid var(--bd);border-radius:8px;padding:2px 9px;text-decoration:none;background:var(--card)}
 .hero{position:relative;text-align:center;color:#fff6ec;background:linear-gradient(160deg,#976f67,#8e665f 55%,#865f58);border-radius:14px;padding:20px 18px 18px;box-shadow:0 3px 10px rgba(90,55,48,.28)}
-.hero:before{content:"";position:absolute;inset:6px;border:1px solid rgba(250,230,222,.55);border-radius:9px;pointer-events:none}
+.hero:before{content:"";position:absolute;inset:6px;border:2px dashed rgba(250,230,222,.75);border-radius:4px;pointer-events:none}
+.fl{position:absolute;width:24px;height:24px;line-height:24px;text-align:center;font-style:normal;font-size:15px;color:#f6d3d3;z-index:1}
+.fl.a{left:6px;top:6px;background:#946c64;border-radius:4px 0 4px 0}
+.fl.b{right:6px;bottom:6px;background:#88605a;border-radius:4px 0 4px 0}
 .brand{font-size:30px;font-weight:700;letter-spacing:.06em;line-height:1.25;font-family:"Noto Serif TC","Songti TC","PMingLiU",serif}
 .sub{font-size:16px;font-weight:600;margin-top:6px;color:#ecdcc9}
 .dv{width:44px;height:2px;background:#f0d9d0;opacity:.75;margin:11px auto}
 .tag{font-size:15px;line-height:1.65;color:#f5e9dc}
 nav{display:flex;gap:6px;margin:12px 0;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:6px 0;z-index:5}
+nav .ic{color:var(--ac)}
 nav button{flex:1;text-align:center;border:1px solid var(--bd);background:var(--card);border-radius:10px;padding:9px 4px;font-size:14px;color:var(--tx);white-space:nowrap;cursor:pointer;box-shadow:var(--sh)}
 h2{font-size:17px;margin:18px 0 8px;border-left:5px solid var(--ac);padding-left:8px}
 .card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin-bottom:10px;box-shadow:var(--sh)}
@@ -48,8 +52,8 @@ ol{margin:6px 0 0;padding-left:20px;font-size:14px}li{margin:3px 0}
 <body>
 <div class="w">
 <div class="topbar"><a class="adm" id="adm" href="#" target="_blank" rel="noopener">後台（勿選）</a></div>
-<div class="hero"><div class="brand">購購🍎SJ周邊代購</div><div class="sub">賣家LINE ID➜siwee07</div><div class="dv"></div><div class="tag">不是最便宜的代購，但是是會把幸福好好交到你手上的代購 ♡</div></div>
-<nav><button data-go="">賣場</button><button data-go="cart">🛒 購物車<span id="cc"></span></button><button data-go="orders">我的訂單</button></nav>
+<div class="hero"><i class="fl a">❤︎</i><i class="fl b">❤︎</i><div class="brand">購購🍎SJ周邊代購</div><div class="sub">賣家LINE ID ➜ siwee07</div><div class="dv"></div><div class="tag">不是最便宜的代購，但是是會把幸福好好交到你手上的代購 ♡</div></div>
+<nav><button data-go=""><span class="ic">✿</span> 賣場</button><button data-go="cart"><span class="ic">✿</span> 購物車<span id="cc"></span></button><button data-go="orders"><span class="ic">✿</span> 我的訂單</button></nav>
 <div id="app"></div>
 </div>
 <div id="toast" class="hide"></div>
